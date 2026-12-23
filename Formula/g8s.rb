@@ -1,7 +1,7 @@
 class G8s < Formula
   desc "Zero-Trust Process & Capability Harness for AI Agents"
   homepage "https://github.com/tamld/g8s"
-  version "0.27.1"
+  version "0.28.0"
   license "MIT"
 
   livecheck do
@@ -12,17 +12,17 @@ class G8s < Formula
   on_macos do
     # darwin_all is a fat/universal binary covering both Intel and Apple Silicon.
     url "https://github.com/tamld/g8s/releases/download/v#{version}/g8s_#{version}_darwin_all.tar.gz"
-    sha256 "7d7dad60cad9ad7daa7b3358bf90a6030c0f6e8b1fb8651e9ac57c315bb758e2" # darwin_all universal
+    sha256 "3bcee60a4d554231f92b16f51ff71da4016409db76abaca2861f72100e2d4552" # darwin_all universal
   end
 
   on_linux do
     on_intel do
       url "https://github.com/tamld/g8s/releases/download/v#{version}/g8s_#{version}_linux_amd64.tar.gz"
-      sha256 "a82ebb2db62b89a13f947051fa1737c81dbdf2cab4a8c4df4147e2625188f27c" # linux amd64
+      sha256 "e25ec7a2bace5ee19ff97abb63a158bf12d718c563b7f684bdff2a87d26f0812" # linux amd64
     end
     on_arm do
       url "https://github.com/tamld/g8s/releases/download/v#{version}/g8s_#{version}_linux_arm64.tar.gz"
-      sha256 "81ead239fa3cb41a1345695984747ec7201d46a9fa5c565d6c8badf3c4ff20f4" # linux arm64
+      sha256 "3db97b06a5683aed5e1352e0598cc16fb8fd53700b1d6e187c9cc84deffce6a2" # linux arm64
     end
   end
 
